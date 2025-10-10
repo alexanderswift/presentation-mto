@@ -9,8 +9,8 @@ footer: 'Alexander Swift https://www.linkedin.com/in/alexanderswift/'
 
 ---
 # Interview Scenario: Data Breach
-### *Todays session: **Addressing Recurrence & Security Awareness Concerns**.*
-### *Cybersecurity Strategy and Response Plan: **Control, Confidence & Capability**.*
+### Todays session: **Addressing Recurrence & Security Awareness Concerns**.
+### Cybersecurity Strategy and Response Plan: **Control, Confidence & Capability**.
 
 <style>
 .vspace { height: 4.5rem; }
@@ -53,13 +53,11 @@ footer: 'Alexander Swift https://www.linkedin.com/in/alexanderswift/'
 ---
 
 ### **Incident Overview**
-
 * What happened: Names, emails, phones, purchase inquiries exposed. 
 * Attack path: Employee endpoint → Database → SQL injection.
 - Detection time: Last 7 days (performance degradation, not security alerts)!
 
 ### **Business Impact**
-
 * Personally Identifiable Information (PII) records, Potential Notifiable Data Breach (NDB) and multi-million dollar fines. 
 * Business risk (e.g., increased operational costs, cyber insurance, reputation, regulatory exposure, trust and distraction / disruption)
 * Potential onward exposure of customers to email scams, "You've won a Fireblade, click here". 
