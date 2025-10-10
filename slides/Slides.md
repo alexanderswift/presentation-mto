@@ -1,7 +1,6 @@
 ---
 marp: true
-theme: custom-default
-# theme: gaia
+theme: default
 _class: lead
 paginate: true
 backgroundColor: #ffffffff
@@ -47,11 +46,9 @@ footer: 'Alexander Swift https://www.linkedin.com/in/alexanderswift/'
 
 ### **Executive Summary**
 
-Vulnerability, '*a weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed a people, process and technology vulnerabilities.
+**Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed a people, process and technology vulnerabilities.
 
-*Our goal is a significant reduction in the likelihood of recurrence, uplift security culture, cyber controls and embed resilience into our operations.*
-
-**Control, Confidence & Capability**
+**Our goal:** A significant reduction in the likelihood of recurrence, uplift security culture, cyber controls and embed resilience into our operations.*
 
 ---
 
