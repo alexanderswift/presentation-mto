@@ -80,39 +80,34 @@ body {
 ---
 ### **Strategic Response**
 **Risk and Investment Focus:** Building capabilities in order of criticality, risk reduction and cost.
-
-The strategic remediation plan is how the incident becomes a turning point, a reduced risk of recurrence. 
-Lessons learned translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
-
-1) Strengthen identity, access and time to detection limiting exposure *if* breached again. 
-2) Uplift observability, policy and governance across all assets, inc 3rd party to deliver confidence in security & non-repudiation of actions.
-3) Embed a security culture through awareness and accountability.
+**Strategic Remediation Plan** is how the incident becomes a turning point, a reduced risk of recurrence. 
+**Lessons learned** translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
 
 ---
 
 # Strategy Roadmap: 
 
-**Containment, Controls & Capability**.
-
-  **Short Term (0–3 months): Business-led, Determine Risks and Baseline, Measure & Contain**
+  **Short Term (0–3 months): Containment** 
+    - Business-led, Determine Risks and Baseline, Measure & Contain.
+    - Strengthen identity & access, detection time, limit exposure *if* breached again.
  
-  **Mid Term (3–12 months): Employee uplift, Strengthen Controls, Defense-in-Depth**
+  **Mid Term (3–12 months): Controls**
+    - Employee uplift, Strengthen Controls, Defense-in-Depth.
+    - Uplift observability, policy and governance across all assets, inc 3rd party to deliver confidence in security & non-repudiation of actions.
  
-  **Long Term (12+ months): Resilience, Culture, Governance Framework and People Capability**
-
+  **Long Term (12+ months): Capability** 
+    - Resilience, Culture, Governance Framework and People Capability.
+    - Embed a security culture through awareness and accountability.
+    
 ---
 
 ### The Solution: Defense-in-Depth (Layered Security)
 
-Information security strategy integrating people, technology, and operations capabilities to establish viable controls across the organisation.
+**Result:** Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.
 
-**Result: Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.**
-
-<div style="flex: 1;font-size: 0;">
-
-Short-Term Plan (0–3 months)
+##### Short-Term Plan (0–3 months)
   * Review access management, MFA, and privilege audits
-  * Validate and harden all high-risk systems
+  * Partner with Business, assess all high-risk systems
   * Conduct compromise table-top simulations
   * Review endpoint protection and logging
   * Mandatory refresher training for all employees
@@ -122,15 +117,15 @@ Short-Term Plan (0–3 months)
   </div>
   <div style="flex: 1;">
   
-  ## Mid-Term Plan (3–12 months) 
+  ##### Mid-Term Plan (3–12 months) 
   * Focus: Uplift, Integration, Culture
-  * Implement continuous vulnerability management and compliance dashboard
+  * Implement vulnerability and compliance dashboard
   * Deploy phishing simulation and role-based training
   * Introduce security champions in business units
-  * Update incident response playbooks and tabletop testing
+  * Uplift incident response playbooks and testing
 *Outcome:* “Security becomes part of daily operations.”
   </div>
-  
+
 --- Key Metrics for Success
 
 
@@ -139,7 +134,7 @@ Short-Term Plan (0–3 months)
   ## Long-Term Plan (12+ months)
   * Focus: Resilience, Governance, Trust
   * Mature into a **Security-by-Design** model
-  * Embed cyber awareness into onboarding and performance metrics
+  * Embed cyber awareness into onboarding and KPIs
   * Establish Cyber Risk Committee reporting to the Board
   * Adopt ISO 27001 / Essential Eight maturity roadmap
   * Partner with HR for sustained behavioural change
