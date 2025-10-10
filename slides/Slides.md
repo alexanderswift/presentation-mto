@@ -64,14 +64,17 @@ footer: 'Alexander Swift https://www.linkedin.com/in/alexanderswift/'
 
 ---
 
-### Failure of Controls (Root Causes)**
-
+### **Failure of Controls (Root Causes)**
 The incident exposed systemic people, process and technology problems.
 
-
-* **Technical:** Inadequate patch management or visibility on major site.
-* **Human:** Employee awareness gap; phishing or malware execution.
-* **Systemic:** Lack of integrated detection and response; insufficient training cadence.
+**People:** 
+  - Awareness phishing or malware execution.
+  - Secure coding / database input sanitisation techniques missing.
+  - Supplier & 3rd party risk management.
+* **Process:** 
+  - Lack of integrated detection and response; insufficient training cadence.
+* **Technical:** 
+  - Inadequate patch management or visibility on major site.
 
 ---
 
@@ -84,7 +87,7 @@ The incident exposed systemic people, process and technology problems.
 │    ↓ If compromised...                                    │
 │ Layer 2: Network (segmentation, zero trust)               │
 │    ↓ If bypassed...                                       │
-│ Layer 3: Application (WAF, input sanitization)            │
+│ Layer 3: Application (WAF, input sanitisation)            │
 │    ↓ If exploited...                                      │
 │ Layer 4: Rate Limiting (query throttling, alerts)         │
 │    ↓ If breached...                                       │
