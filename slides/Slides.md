@@ -7,23 +7,23 @@ backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
 footer: 'Alexander Swift'
 
-<style>
-body {
-  font-size: 13px;
-}
-</style>
-
 ---
 # Interview Scenario: Data Breach
 ### Todays session: **Addressing Recurrence & Security Awareness Concerns**.
 ### Cybersecurity Strategy and Response Plan: **Contain, Controls & Capability**.
 
 <style>
+body {
+  font-size: 13px;
+}
+</style>
+
+<style>
 .vspace { height: 4.5rem; }
 </style>
 
 <style>
-.vspace { height: .5rem; }
+.vspace { height: 5.5rem; }
 </style>
 <div class="vspace" aria-hidden="true"></div>
 
