@@ -64,7 +64,7 @@ body {
 ### **Business Impact**
 * PII records, potential Notifiable Data Breach (NDB) and exposure to multi-million dollar fines.
 * Business risk (e.g., reputation, regulatory exposure, trust, business disruption, distraction and increased cyber insurance cost).
-* Potential onward exposure of customers to email and phone scams/phishing. 
+* Potential onward exposure of customers to email and phone scams/phishing.
 
 ---
 
@@ -81,48 +81,42 @@ body {
 ### **Strategic Response**
 **Risk and Investment Focus:** Building capabilities in order of criticality, risk reduction and cost.
 
-The strategic remediation plan is how the incident becomes a turning point, no recurrence. 
+The strategic remediation plan is how the incident becomes a turning point, a reduced risk of recurrence. 
 Lessons learned translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
 
 1) Strengthen identity, access and time to detection limiting exposure *if* breached again. 
 2) Uplift observability, policy and governance across all assets, inc 3rd party to deliver confidence in security & non-repudiation of actions.
 3) Embed a security culture through awareness and accountability.
 
---- 
-
-Select an cyber framework that fits the business, for this exercise - NIST Framework Alignment.  
-IDENTIFY → PROTECT → DETECT → RESPOND → RECOVER
-
-**Priority Gaps This Breach Exposed:**
-- **DETECT**: Time to detection, no security events, logs for non-repudiation of activity. 
-- **PROTECT**: Network segmentation, web application firewall, rate limits, input validation. 
-- **RESPOND**: Playbooks, exfiltration kill-chain, incident & forensic. 
-
 ---
 
-Strategy: NIST Cybersecurity Framework (CSF) Alignment
+# Strategy Roadmap: 
 
-**Containment, Controls & Capability**. 
-  **Short Term (0–3 months): Determine Risks and Baseline, Measure & Contain**
+**Containment, Controls & Capability**.
+
+  **Short Term (0–3 months): Business-led, Determine Risks and Baseline, Measure & Contain**
+ 
   **Mid Term (3–12 months): Employee uplift, Strengthen Controls, Defense-in-Depth**
-  **Long Term (12+ months): Resilience, Culture, Governance and Capability**
+ 
+  **Long Term (12+ months): Resilience, Culture, Governance Framework and People Capability**
 
 ---
 
 ### The Solution: Defense-in-Depth (Layered Security)
 
-Information security strategy integrating people, technology, and operations capabilities to establish variable barriers across multiple layers of the organisation.
+Information security strategy integrating people, technology, and operations capabilities to establish viable controls across the organisation.
 
 **Result: Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.**
 
 <div style="flex: 1;font-size: 0;">
 
 Short-Term Plan (0–3 months)
+  * Review access management, MFA, and privilege audits
   * Validate and harden all high-risk systems
-  * Conduct full compromise assessment
+  * Conduct compromise table-top simulations
   * Review endpoint protection and logging
   * Mandatory refresher training for all employees
-  * CEO/ELT weekly updates on progress
+  * CEO/ELT bi-weekly updates on progress
 *Outcome:* “Assurance of control and no active threat.” 
  
   </div>
@@ -130,14 +124,16 @@ Short-Term Plan (0–3 months)
   
   ## Mid-Term Plan (3–12 months) 
   * Focus: Uplift, Integration, Culture
-  * Implement continuous vulnerability management and patch compliance dashboard
+  * Implement continuous vulnerability management and compliance dashboard
   * Deploy phishing simulation and role-based training
   * Introduce security champions in business units
   * Update incident response playbooks and tabletop testing
-  * Review access management, MFA, and privilege audits
 *Outcome:* “Security becomes part of daily operations.”
-
   </div>
+  
+--- Key Metrics for Success
+
+
   <div style="flex: 1;">
 
   ## Long-Term Plan (12+ months)
@@ -155,7 +151,7 @@ Short-Term Plan (0–3 months)
 ---
 
 
-### **Slide 10: Key Metrics for Success**
+### **Key Metrics**
 
 * Zero breaches
 * % systems 
