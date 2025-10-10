@@ -68,32 +68,19 @@ footer: 'Alexander Swift - https://www.linkedin.com/in/alexanderswift/'
 
 ###### The incident highlighted systemic control weaknesses across people, process and technology. 
 
-  - Insufficient observability and non-repudiation across systems, limiting early detection and forensic confidence.
-  - Weak network segmentation and poor data handling and validation practices.
+  - Observability and non-repudiation across systems, limiting early detection and forensic confidence.
+  - Network segmentation, poor data handling and validation practices.
   - Awareness and training gaps around phishing, malware handling, and secure IT & development practices.
   - Inadequate third-party and supplier risk management, unclear escalation and notification procedures.
   - Absence of a coordinated detection and response framework spanning business and technology domains.
 
 ---
 
-
 ### The Solution: Defense-in-Depth (Layered Security)
 
-**10 controls at 50% effectiveness > 1 control at 99% effectiveness**
-```
-┌───────────────────────────────────────────────────────────┐
-│ Layer 1: Endpoint (EDR, web & proxy, user training)       │
-│    ↓ If compromised...                                    │
-│ Layer 2: Network (segmentation, zero trust)               │
-│    ↓ If bypassed...                                       │
-│ Layer 3: Application (WAF, input sanitisation)            │
-│    ↓ If exploited...                                      │
-│ Layer 4: Rate Limiting (query throttling, alerts)         │
-│    ↓ If breached...                                       │
-│ Layer 5: Data Protection (encryption, DLP)                │
-│    ↓ Throughout & Always...                               │
-│ Layer 6: Detection (SIEM & Logs SOC, Incident Response)   │
-└───────────────────────────────────────────────────────────┘
+> 10 controls at 50% effectiveness > 1 control at 99% effectiveness.
+**Result: Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.**
+
 
 ---
 
@@ -189,91 +176,28 @@ Expect questions like:
 * “How are we measuring improvement?”
 * “What external validation are we seeking?”
 
----- 
-<!-- Speaker Notes -->
-## 2. Speaker nots and Lists
-
-- Item 1
-- Item 2
-- Item 3
-<!-- Can have multiple on a slide -->
-
 ---
-
-## 3. Speaker notes and images
-<!-- Can also do a multiline
-comment that will show in notes -->
-
-![Image](https://picsum.photos/800/600)
-
----
-
-## 4. Centered images
-
-You can center images
-
-![center](https://picsum.photos/800/600)
-
----
-
-## 5. Slide 4
-
-> This is a quote.
-
----
-
-## 6. Tables
-
-| Column 1 | Column 2 |
-| -------- | -------- |
-| Item 1   | Item 2   |
-| Item 3   | Item 4   |
-
----
-
-![bg opacity](https://picsum.photos/800/600?image=53)
 ## 7. Columns
 
-<div class="columns">
-<div>
+<div style="display: flex; gap: 2rem;">
+  <div style="flex: 1;">
+  
+  ## Left
 
-## Left
+  - 1kjhlkjqhegkjhljkhjhjkh 
+  - 2
 
-- 1
-- 2
+  </div>
+  <div style="flex: 1;">
+  
+  ## Right
 
-</div>
-<div>
+  - 3 kjhljkhjhh 
+  - 4
 
-## Right
-
-- 3
-- 4
-
-</div>
+  </div>
 </div>
 
 ---
 
-
----
-
-# <!--fit--> Questions? 
-
----
-
-<!-- Needed for mermaid, can be anywhere in file except frontmatter -->
-<script type="module">
-  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-  mermaid.initialize({ startOnLoad: true });
-</script>
-
-# 10. Mermaid
-
-<div class="mermaid">
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-</div>
+# <!--fit--> Questions?
