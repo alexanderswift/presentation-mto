@@ -46,14 +46,14 @@ footer: 'Alexander Swift'
 
 **Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed a people, process and technology vulnerabilities.
 
-**Our goal:** A significant reduction in the likelihood of recurrence, uplift security education, uplift cyber controls and embed resilience into our operations.
+**Our goal:** A significant reduction in the likelihood of recurrence, uplift security education, uplift cyber controls and embed fit-for-purpose security into our operations.
 
 ---
 
 ### **Incident Overview**
-* What Happened: Personally Identifiable Information, names, emails, phones . 
+* What Happened: Unauthorised access to Personally Identifiable Information, names, emails, phone.
 * Attack Path: Employee endpoint → Database → SQL injection.
-* Detection Time: Last 7 days, triggered by performance, not security alerts!
+* Detection Time: Last 7 days, triggered by performance not security alerts!
 
 ### **Business Impact**
 * PII records, potential Notifiable Data Breach (NDB) and exposure to multi-million dollar fines.
@@ -64,35 +64,81 @@ footer: 'Alexander Swift'
 
 ### **Failure of Controls (Root Causes)**
 
-###### The incident highlighted systemic control weaknesses across people, process and technology. 
-
+###### Systemic control weaknesses across people, process and technology. 
   - Observability and non-repudiation across systems, limiting early detection and forensic confidence.
-  - Network segmentation, poor data handling and validation practices.
-  - Awareness and training gaps around phishing, malware handling, and secure IT & development practices.
-  - Inadequate third-party and supplier risk management, unclear escalation and notification procedures.
+  - Poor segmentation, data handling and validation practices enabled misuse of systems.
+  - Awareness gaps around phishing, malware handling, and secure IT & development practices enabled the breach.
+  - Inadequate or unclear third-party & supplier risk management, escalation and notification procedures failed to provide clarity.
   - Absence of a coordinated detection and response framework spanning business and technology domains.
+
+---
+### **Strategic Response**
+
+**Risk and Investment Focus:** Building capabilities in order of criticality,  
+**1. Segment Networks** | Employee/production isolation | Flat network, direct database access | Lateral movement in minutes |
+| **2. Clear Routines** | Input sanitization, rate limits, logging | Vulnerable code, no limits, minimal or unavlaible logs | SQL injection + mass exfiltration |
+| **3. Layered Defenses** | Multiple overlapping control failure | Every layer failed |
+
+
+Our Strategy: NIST Framework Alignment
+
+IDENTIFY → PROTECT → DETECT → RESPOND → RECOVER
+
+**Priority Gaps This Breach Exposed:**
+- **DETECT**: 7-day delay, no SIEM, logs deletable by attackers
+- **PROTECT**: No segmentation, no rate limits, weak input validation
+- **RESPOND**: No playbook, reactive crisis management
+
+**Investment Focus:** Building capabilities in order of criticality
+
+**Control, Confidence & Capability**. 
+  **Short Term (0–3 months): Baseline, Measure & Gain Control**
+  **Mid Term (3–12 months): Strengthen, Educate & Gain Confidence**
+  **Long Term (12+ months): Embed and Scale Capability**
+
+  Short-Term Actions (0–3 months)	3 min	Show immediate containment & confidence measures
+6. Mid-Term Actions (3–12 months)	3 min	Show systemic improvement & employee uplift
+7. Long-Term Vision (12+ months)	2 min	Position towards resilience, culture, governance
 
 ---
 
 ### The Solution: Defense-in-Depth (Layered Security)
 
-> 10 controls at 50% effectiveness > 1 control at 99% effectiveness.
+Information security strategy integrating people, technology, and operations capabilities to establish variable barriers across multiple layers of the organisation.
+
 **Result: Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.**
 
-
----
-
-### **Slide 6: Strategic Response Framework**
-
-* Introduce 3 horizons:
-  **Short Term (0–3 months): Baseline, Measure & Stabilise**
-  **Mid Term (3–12 months): Strengthen and Educate**
-  **Long Term (12+ months): Embed and sustain**
-
-*(Show as a timeline graphic.)*
+<div style="display: flex; gap: 2rem;">
+  <div style="flex: 1;">
   
+  ## People
+
+  - 1  
+  - 2
+
+  </div>
+  <div style="flex: 1;">
+  
+  ## Process 
+
+  - 3 kjhljkhjhh 
+  - 4
+
+  </div>
+  <div style="flex: 1;">
+  
+  ## Technology
+
+  - 3 kjhljkhjhh 
+  - 4
+
+  </div>
+</div>
+
 
 ---
+
+
 
 ### **Slide 7: Short-Term Plan (0–3 months)**
 
