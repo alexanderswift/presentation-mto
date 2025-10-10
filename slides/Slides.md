@@ -7,6 +7,12 @@ backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
 footer: 'Alexander Swift'
 
+<style>
+body {
+  font-size: 13px;
+}
+</style>
+
 ---
 # Interview Scenario: Data Breach
 ### Todays session: **Addressing Recurrence & Security Awareness Concerns**.
@@ -51,7 +57,7 @@ footer: 'Alexander Swift'
 ---
 
 ### **Incident Overview**
-* What Happened: Unauthorised access to Personally Identifiable Information, names, emails, phone.
+* What Happened: Unauthorised access to Personally Identifiable Information.
 * Attack Path: Employee endpoint → Database → SQL injection.
 * Detection Time: days, triggered by performance not security alerts!
 
@@ -100,11 +106,9 @@ Information security strategy integrating people, technology, and operations cap
 
 **Result: Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.**
 
-<div style="display: flex; gap: 2rem;">
-  <div style="flex: 1;">
-  
-  ## Short-Term Plan (0–3 months)
+<div style="flex: 1;font-size: 0;">
 
+Short-Term Plan (0–3 months)
   * Validate and harden all high-risk systems
   * Conduct full compromise assessment
   * Review endpoint protection and logging
@@ -112,7 +116,6 @@ Information security strategy integrating people, technology, and operations cap
   * CEO/ELT weekly updates on progress
 *Outcome:* “Assurance of control and no active threat.” 
  
-
   </div>
   <div style="flex: 1;">
   
@@ -127,7 +130,7 @@ Information security strategy integrating people, technology, and operations cap
 
   </div>
   <div style="flex: 1;">
-  
+
   ## Long-Term Plan (12+ months)
   * Focus: Resilience, Governance, Trust
   * Mature into a **Security-by-Design** model
@@ -152,19 +155,6 @@ Information security strategy integrating people, technology, and operations cap
 * Awareness training completion rates
 * Audit findings closed within timeframe
 *Outcome:* “Transparent accountability and measurable progress.”
-
----
-
-
-## 💡 Optional Q&A Preparation (10 min)
-
-Expect questions like:
-
-* “How do we ensure employees take this seriously?”
-* “What’s the cost or resource implication?”
-* “What assurance do we have it won’t happen again?”
-* “How are we measuring improvement?”
-* “What external validation are we seeking?”
 
 ---
 
