@@ -5,7 +5,7 @@ _class: lead
 paginate: true
 backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
-footer: 'Alexander Swift - https://www.linkedin.com/in/alexanderswift/'
+footer: 'Alexander Swift'
 
 ---
 # Interview Scenario: Data Breach
@@ -21,8 +21,6 @@ footer: 'Alexander Swift - https://www.linkedin.com/in/alexanderswift/'
 </style>
 <div class="vspace" aria-hidden="true"></div>
 
-
-<!-- CSS class variant -->
 <style>
 .headshot-wrapper {
   text-align: center;
@@ -48,14 +46,14 @@ footer: 'Alexander Swift - https://www.linkedin.com/in/alexanderswift/'
 
 **Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed a people, process and technology vulnerabilities.
 
-**Our goal:** A significant reduction in the likelihood of recurrence, uplift security culture, cyber controls and embed resilience into our operations.*
+**Our goal:** A significant reduction in the likelihood of recurrence, uplift security education, uplift cyber controls and embed resilience into our operations.
 
 ---
 
 ### **Incident Overview**
 * What Happened: Personally Identifiable Information, names, emails, phones . 
 * Attack Path: Employee endpoint → Database → SQL injection.
-* Detection Time: Last 7 days (performance degradation, not security alerts)!
+* Detection Time: Last 7 days, triggered by performance, not security alerts!
 
 ### **Business Impact**
 * PII records, potential Notifiable Data Breach (NDB) and exposure to multi-million dollar fines.
