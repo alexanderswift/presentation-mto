@@ -9,15 +9,15 @@ backgroundImage: url('https://marp.app/assets/hero-background.svg')
 footer: 'https://www.linkedin.com/in/alexanderswift/'
 
 ---
-# Interview Scenario: Moto Co, Data Breach
-### The plan: Control, Confidence & Capability
+# Interview Scenario: Data Breach
+## The plan: Control, Confidence & Capability
 <style>
-.vspace { height: 2.5rem; }
+.vspace { height: 0.5rem; }
 </style>
 
 By Alexander Swift
 <style>
-.vspace { height: 1.5rem; }
+.vspace { height: 7.5rem; }
 </style>
 <div class="vspace" aria-hidden="true"></div>
 
@@ -55,16 +55,17 @@ By Alexander Swift
 
 ---
 
-### **Slide 1: Title Slide**
-
-* “Post-Incident Cybersecurity Strategy and Response Plan”
-* Alexander Swift, role, and date
-
+### **Todays session, Addressing Leadership Concerns**
+- Risk of Recurrence: *We need assurance that this type of breach will not happen again.*
+- Employee security awareness.
+- Cybersecurity Strategy and Response Plan: **Control, Confidence & Capability**
 ---
 
-### **Slide 2: Executive Summary**
+### **Executive Summary**
 
-* “The incident exposed both a technical vulnerability and a human factor.”
+Vulnerability, '**a weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.**'
+
+- The incident exposed a technical and process vulnerability and a human factor.
 * “This presentation outlines our strategic response to address both.”
 * Include one sentence on your overall objective:
   *“Our goal is to prevent recurrence, uplift security culture, and embed resilience into our operations.”*
