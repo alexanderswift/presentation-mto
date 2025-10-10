@@ -53,12 +53,12 @@ footer: 'Alexander Swift - https://www.linkedin.com/in/alexanderswift/'
 ---
 
 ### **Incident Overview**
-* What happened: Personally Identifiable Information, names, emails, phones . 
-* Attack path: Employee endpoint → Database → SQL injection.
-* Detection time: Last 7 days (performance degradation, not security alerts)!
+* What Happened: Personally Identifiable Information, names, emails, phones . 
+* Attack Path: Employee endpoint → Database → SQL injection.
+* Detection Time: Last 7 days (performance degradation, not security alerts)!
 
 ### **Business Impact**
-* PII records, potential Notifiable Data Breach (NDB) and multi-million dollar fines.
+* PII records, potential Notifiable Data Breach (NDB) and exposure to multi-million dollar fines.
 * Business risk (e.g., reputation, regulatory exposure, trust, business disruption, distraction and increased cyber insurance cost).
 * Potential onward exposure of loyal customers to email and phone scams/phishing. 
 
