@@ -7,14 +7,7 @@ paginate: true
 backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
 footer: 'https://www.linkedin.com/in/alexanderswift/'
-h1 {
-  font-size: 1.5rem;
-  color: #09c;
-}
 
-h2 {
-  font-size: 1.25rem;
-}
 ---
 # Interview Scenario: Moto Co, Data Breach
 ### The plan: Control, Confidence & Capability
