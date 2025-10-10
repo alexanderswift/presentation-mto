@@ -5,7 +5,7 @@ _class: lead
 paginate: true
 backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
-footer: 'Alexander Swift https://www.linkedin.com/in/alexanderswift/'
+footer: 'Alexander Swift - https://www.linkedin.com/in/alexanderswift/'
 
 ---
 # Interview Scenario: Data Breach
@@ -65,18 +65,17 @@ footer: 'Alexander Swift https://www.linkedin.com/in/alexanderswift/'
 ---
 
 ### **Failure of Controls (Root Causes)**
-The incident exposed systemic people, process and technology problems.
 
-**People:** 
-  - Awareness phishing or malware execution.
-  - Secure coding / database input sanitisation techniques missing.
-  - Supplier & 3rd party risk management.
-* **Process:** 
-  - Lack of integrated detection and response; insufficient training cadence.
-* **Technical:** 
-  - Inadequate patch management or visibility on major site.
+###### The incident highlighted systemic control weaknesses across people, process and technology. 
+
+  - Insufficient observability and non-repudiation across systems, limiting early detection and forensic confidence.
+  - Weak network segmentation and poor data handling and validation practices.
+  - Awareness and training gaps around phishing, malware handling, and secure IT & development practices.
+  - Inadequate third-party and supplier risk management, unclear escalation and notification procedures.
+  - Absence of a coordinated detection and response framework spanning business and technology domains.
 
 ---
+
 
 ### The Solution: Defense-in-Depth (Layered Security)
 
