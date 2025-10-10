@@ -1,11 +1,4 @@
-# Executive Summary
-## Motorcycle Co Data Breach - Response & Strategic Remediation
 
----
-
-
-
----
 
 ### What Failed: Three Simple Rules Violated
 
@@ -64,18 +57,26 @@ IDENTIFY → PROTECT → DETECT → RESPOND → RECOVER
 - ✓ Network segmentation (employee/production isolation)
 - ✓ EDR deployment (endpoint compromise detection)
 - ✓ Input sanitization & WAF (block SQL injection)
+ontinuous vulnerability management</li>
+      <li>Phishing simulations & role-based training</li>
+      <li>Improve observability and response playbooks</li>
 
 **Mid-Term (Months 3-9): $650K**
 - ✓ Zero trust architecture (verify every access)
 - ✓ 24/7 monitoring & correlation (MITRE ATT&CK-based)
 - ✓ Security training program (reduce human error 82% → <5%)
+- <h3>Embed & Sustain</h3>
+    <p>Governance, culture and design changes to make security durable.</p>
+    <
 - ✓ Vulnerability management (7-day remediation SLAs)
+      <li>Board reporting & Cyber Risk Committee</li>
 
 **Long-Term (Months 9-24): $880K**
 - ✓ 24/7 SOC with threat hunting
 - ✓ Crisis management & IR playbooks
 - ✓ Business continuity/disaster recovery
 - ✓ ISO 27001 certification
+- Security-by-Design & policy automation
 
 **Total: $1.88M over 24 months**
 

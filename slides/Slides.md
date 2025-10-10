@@ -6,18 +6,19 @@ _class: lead
 paginate: true
 backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
-footer: 'https://www.linkedin.com/in/alexanderswift/'
+footer: 'Alexander Swift https://www.linkedin.com/in/alexanderswift/'
 
 ---
 # Interview Scenario: Data Breach
-## The plan: Control, Confidence & Capability
+### *Todays session: **Addressing Recurrence & Security Awareness Concerns**.*
+### *Cybersecurity Strategy and Response Plan: **Control, Confidence & Capability**.*
+
 <style>
-.vspace { height: 0.5rem; }
+.vspace { height: 4.5rem; }
 </style>
 
-By Alexander Swift
 <style>
-.vspace { height: 7.5rem; }
+.vspace { height: .5rem; }
 </style>
 <div class="vspace" aria-hidden="true"></div>
 
@@ -41,59 +42,37 @@ By Alexander Swift
   <img src="img/me.jpeg" alt="Alexander Swift — headshot" class="headshot" />
 </div>
 
----
 
-## Agenda
- 1) Opening & Context (2 min) | Set tone, summarise incident in plain English
- 2) Impact Summary (2 min)    | Acknowledge what happened and its implications    |
-3) Root Cause Analysis (2 min)           | 2 min    | Explain systemic issues, not just technical fault |
-4) Strategic Plan Overview         | 1 min    | Introduce 3-phase plan (short, mid, long term)    |
-5) Short-Term Actions (0–3 months) | 3 min    | Show immediate containment & confidence measures  |
-6) Mid-Term Actions (3–12 months)  | 3 min    | Show systemic improvement & employee uplift       |
-7) Long-Term Vision (12+ months)   | 2 min    | Position towards resilience, culture, governance  |
-8) Questions?                         | 10 min   | Reassure and invite questions                     |
-
----
-
-### **Todays session, Addressing Leadership Concerns**
-- Risk of Recurrence: *We need assurance that this type of breach will not happen again.*
-- Employee security awareness.
-- Cybersecurity Strategy and Response Plan: **Control, Confidence & Capability**
 ---
 
 ### **Executive Summary**
 
-Vulnerability, '**a weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.**'
+Vulnerability, '*a weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed a people, process and technology vulnerabilities.
 
-- The incident exposed a technical and process vulnerability and a human factor.
-* “This presentation outlines our strategic response to address both.”
-* Include one sentence on your overall objective:
-  *“Our goal is to prevent recurrence, uplift security culture, and embed resilience into our operations.”*
+*Our goal is a significant reduction in the likelihood of recurrence, uplift security culture, cyber controls and embed resilience into our operations.*
 
----
-
-### **Slide 3: Incident Overview (Plain Language)**
-
-* What happened: breach source, timeline (very brief)
-* Root issue: started on employee endpoint, exploited external-facing system
-* Immediate containment achieved by [X] date
-* No ongoing threat
-
-*(Keep this tight — leadership wants to know we understand what happened and have control.)*
+**Control, Confidence & Capability**
 
 ---
 
-### **Slide 4: Impact Summary**
+### **Incident Overview**
 
-* Data exposure or operational disruption summary
-* Business risk (e.g., reputation, regulatory exposure, trust)
-* Lessons learned: *"The breach highlighted systemic gaps — not a single point failure."*
+* What happened: Names, emails, phones, purchase inquiries exposed. 
+* Attack path: Employee endpoint → Database → SQL injection.
+- Detection time: Last 7 days (performance degradation, not security alerts)!
+
+### **Business Impact**
+
+* Personally Identifiable Information (PII) records, Potential Notifiable Data Breach (NDB) and multi-million dollar fines. 
+* Business risk (e.g., increased operational costs, cyber insurance, reputation, regulatory exposure, trust and distraction / disruption)
+* Potential onward exposure of customers to email scams, "You've won a Fireblade, click here". 
 
 ---
 
-### **Slide 5: Root Cause Analysis**
+### Failure of Controls (Root Causes)**
 
-**Key contributing factors:**
+The incident exposed a people, process and technology vulnerabilities.
+
 
 * **Technical:** Inadequate patch management or visibility on major site.
 * **Human:** Employee awareness gap; phishing or malware execution.
@@ -106,62 +85,12 @@ Vulnerability, '**a weakness in an information system, security procedures, inte
 ### **Slide 6: Strategic Response Framework**
 
 * Introduce 3 horizons:
-  **Short Term (0–3 months): Stabilise and contain**
-  **Mid Term (3–12 months): Strengthen and educate**
+  **Short Term (0–3 months): Baseline, Measure & Stabilise**
+  **Mid Term (3–12 months): Strengthen and Educate**
   **Long Term (12+ months): Embed and sustain**
 
 *(Show as a timeline graphic.)*
-
----
-
-<!-- Timeline slide: three horizons — Marp-friendly -->
-## Strategic Roadmap: 3 Horizons
-
-<style>
-.timeline { display:flex; flex-direction:row; justify-content:space-between; align-items:stretch; gap:1rem; }
-.phase { flex:1; padding:1rem; border-radius:8px; background:linear-gradient(135deg, rgba(255,255,255,0.06), rgba(0,0,0,0.04)); box-shadow:0 2px 8px rgba(0,0,0,0.06); }
-.phase h3 { margin:0 0 0.25rem 0; }
-.phase p { margin:0.25rem 0 0 0; font-size:0.95rem; }
-.phase .meta { font-size:0.85rem; opacity:0.85; margin-bottom:0.5rem; }
-@media (max-width:900px) { .timeline { flex-direction:column; } }
-</style>
-
-<div class="timeline">
-  <div class="phase">
-    <div class="meta">0–3 months • Short Term</div>
-    <h3>Stabilise & Contain</h3>
-    <p>Immediate actions to stop further impact, confirm containment, and communicate to stakeholders.</p>
-    <ul>
-      <li>Compromise assessment & containment</li>
-      <li>Harden critical systems & patch high-risk items</li>
-      <li>Short training blitz and CEO updates</li>
-    </ul>
-  </div>
-
-  <div class="phase">
-    <div class="meta">3–12 months • Mid Term</div>
-    <h3>Strengthen & Integrate</h3>
-    <p>Close security gaps, build tooling, and embed repeatable processes.</p>
-    <ul>
-      <li>Continuous vulnerability management</li>
-      <li>Phishing simulations & role-based training</li>
-      <li>Improve observability and response playbooks</li>
-    </ul>
-  </div>
-
-  <div class="phase">
-    <div class="meta">12+ months • Long Term</div>
-    <h3>Embed & Sustain</h3>
-    <p>Governance, culture and design changes to make security durable.</p>
-    <ul>
-      <li>Security-by-Design & policy automation</li>
-      <li>Board reporting & Cyber Risk Committee</li>
-      <li>Metrics, audits, and continual improvement</li>
-    </ul>
-  </div>
-</div>
-
----
+  
 
 ---
 
