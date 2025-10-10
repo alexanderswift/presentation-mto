@@ -173,3 +173,12 @@ ontinuous vulnerability management</li>
 ---
 
 *Questions?*
+
+Observability
+detection and forensic confidence
+
+Awareness gaps around phishing, malware handling, and secure IT & development practices enabled the breach.
+
+3rd party risk 
+
+recurrence

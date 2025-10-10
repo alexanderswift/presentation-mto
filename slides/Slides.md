@@ -81,6 +81,15 @@ body {
 ### **Strategic Response**
 **Risk and Investment Focus:** Building capabilities in order of criticality, risk reduction and cost.
 
+The strategic remediation plan is how this incident becomes a turning point, not a recurrence. 
+Lessons learned translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
+
+1) Strengthen identity, access and time to detection limiting exposure *if* breached again. 
+2) Uplift observability, policy and governance across all assets, inc 3rd party to deliver security & forensic confidence. 
+3) Embed a security culture through awareness and accountability. 
+
+--- 
+
 Select an cyber framework that fits the business, for this exercise - NIST Framework Alignment.  
 IDENTIFY → PROTECT → DETECT → RESPOND → RECOVER
 
