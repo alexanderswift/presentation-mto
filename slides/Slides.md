@@ -2,6 +2,14 @@
 marp: true
 theme: custom-default
 footer: 'https://example.com'
+marp: true
+theme: gaia
+_class: lead
+paginate: true
+backgroundColor: #ffffffff
+backgroundImage: url('https://marp.app/assets/hero-background.svg')
+footer: 'https://https://www.linkedin.com/in/alexanderswift/'
+
 ---
 
 # 1. Sample Presentation
