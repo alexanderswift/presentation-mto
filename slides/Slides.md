@@ -53,27 +53,45 @@ footer: 'Alexander Swift https://www.linkedin.com/in/alexanderswift/'
 ---
 
 ### **Incident Overview**
-* What happened: Names, emails, phones, purchase inquiries exposed. 
+* What happened: Personally Identifiable Information, names, emails, phones . 
 * Attack path: Employee endpoint → Database → SQL injection.
-- Detection time: Last 7 days (performance degradation, not security alerts)!
+* Detection time: Last 7 days (performance degradation, not security alerts)!
 
 ### **Business Impact**
-* Personally Identifiable Information (PII) records, Potential Notifiable Data Breach (NDB) and multi-million dollar fines. 
-* Business risk (e.g., increased operational costs, cyber insurance, reputation, regulatory exposure, trust and distraction / disruption)
-* Potential onward exposure of customers to email scams, "You've won a Fireblade, click here". 
+* PII records, potential Notifiable Data Breach (NDB) and multi-million dollar fines.
+* Business risk (e.g., reputation, regulatory exposure, trust, business disruption, distraction and increased cyber insurance cost).
+* Potential onward exposure of loyal customers to email and phone scams/phishing. 
 
 ---
 
 ### Failure of Controls (Root Causes)**
 
-The incident exposed a people, process and technology vulnerabilities.
+The incident exposed systemic people, process and technology problems.
 
 
 * **Technical:** Inadequate patch management or visibility on major site.
 * **Human:** Employee awareness gap; phishing or malware execution.
 * **Systemic:** Lack of integrated detection and response; insufficient training cadence.
 
-*(Avoid blame — focus on learnings and systemic prevention.)*
+---
+
+### The Solution: Defense-in-Depth (Layered Security)
+
+**10 controls at 50% effectiveness > 1 control at 99% effectiveness**
+```
+┌───────────────────────────────────────────────────────────┐
+│ Layer 1: Endpoint (EDR, web & proxy, user training)       │
+│    ↓ If compromised...                                    │
+│ Layer 2: Network (segmentation, zero trust)               │
+│    ↓ If bypassed...                                       │
+│ Layer 3: Application (WAF, input sanitization)            │
+│    ↓ If exploited...                                      │
+│ Layer 4: Rate Limiting (query throttling, alerts)         │
+│    ↓ If breached...                                       │
+│ Layer 5: Data Protection (encryption, DLP)                │
+│    ↓ Throughout & Always...                               │
+│ Layer 6: Detection (SIEM & Logs SOC, Incident Response)   │
+└───────────────────────────────────────────────────────────┘
 
 ---
 
@@ -238,7 +256,7 @@ You can center images
 
 ---
 
-# 9. <!--fit--> Large Text
+# <!--fit--> Questions? 
 
 ---
 
