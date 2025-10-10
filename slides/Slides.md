@@ -81,12 +81,12 @@ body {
 ### **Strategic Response**
 **Risk and Investment Focus:** Building capabilities in order of criticality, risk reduction and cost.
 
-The strategic remediation plan is how this incident becomes a turning point, not a recurrence. 
+The strategic remediation plan is how the incident becomes a turning point, no recurrence. 
 Lessons learned translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
 
 1) Strengthen identity, access and time to detection limiting exposure *if* breached again. 
-2) Uplift observability, policy and governance across all assets, inc 3rd party to deliver security & forensic confidence. 
-3) Embed a security culture through awareness and accountability. 
+2) Uplift observability, policy and governance across all assets, inc 3rd party to deliver confidence in security & non-repudiation of actions.
+3) Embed a security culture through awareness and accountability.
 
 --- 
 
@@ -104,7 +104,7 @@ Strategy: NIST Cybersecurity Framework (CSF) Alignment
 
 **Containment, Controls & Capability**. 
   **Short Term (0–3 months): Determine Risks and Baseline, Measure & Contain**
-  **Mid Term (3–12 months): Employee uplift and Strengthen Controls**
+  **Mid Term (3–12 months): Employee uplift, Strengthen Controls, Defense-in-Depth**
   **Long Term (12+ months): Resilience, Culture, Governance and Capability**
 
 ---
