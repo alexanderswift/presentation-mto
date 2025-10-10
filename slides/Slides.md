@@ -7,7 +7,14 @@ paginate: true
 backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
 footer: 'https://www.linkedin.com/in/alexanderswift/'
+h1 {
+  font-size: 1.5rem;
+  color: #09c;
+}
 
+h2 {
+  font-size: 1.25rem;
+}
 ---
 # Interview Scenario: Moto Co, Data Breach
 ### The plan: Control, Confidence & Capability
@@ -43,10 +50,8 @@ By Alexander Swift
 
 ---
 
-
-| Section                            | Duration | Purpose                                           |
-| ---------------------------------- | -------- | ------------------------------------------------- |
-| 1. Opening & Context               | 2 min    | Set tone, summarise incident in plain English     |
+## Agenda
+ Opening & Context               | 2 min    | Set tone, summarise incident in plain English     |
 | 2. Impact Summary                  | 2 min    | Acknowledge what happened and its implications    |
 | 3. Root Cause Analysis             | 2 min    | Explain systemic issues, not just technical fault |
 | 4. Strategic Plan Overview         | 1 min    | Introduce 3-phase plan (short, mid, long term)    |
@@ -60,7 +65,7 @@ By Alexander Swift
 ### **Slide 1: Title Slide**
 
 * “Post-Incident Cybersecurity Strategy and Response Plan”
-* Your name, role, and date
+* Alexander Swift, role, and date
 
 ---
 
@@ -112,6 +117,57 @@ By Alexander Swift
   **Long Term (12+ months): Embed and sustain**
 
 *(Show as a timeline graphic.)*
+
+---
+
+<!-- Timeline slide: three horizons — Marp-friendly -->
+## Strategic Roadmap: 3 Horizons
+
+<style>
+.timeline { display:flex; flex-direction:row; justify-content:space-between; align-items:stretch; gap:1rem; }
+.phase { flex:1; padding:1rem; border-radius:8px; background:linear-gradient(135deg, rgba(255,255,255,0.06), rgba(0,0,0,0.04)); box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+.phase h3 { margin:0 0 0.25rem 0; }
+.phase p { margin:0.25rem 0 0 0; font-size:0.95rem; }
+.phase .meta { font-size:0.85rem; opacity:0.85; margin-bottom:0.5rem; }
+@media (max-width:900px) { .timeline { flex-direction:column; } }
+</style>
+
+<div class="timeline">
+  <div class="phase">
+    <div class="meta">0–3 months • Short Term</div>
+    <h3>Stabilise & Contain</h3>
+    <p>Immediate actions to stop further impact, confirm containment, and communicate to stakeholders.</p>
+    <ul>
+      <li>Compromise assessment & containment</li>
+      <li>Harden critical systems & patch high-risk items</li>
+      <li>Short training blitz and CEO updates</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="meta">3–12 months • Mid Term</div>
+    <h3>Strengthen & Integrate</h3>
+    <p>Close security gaps, build tooling, and embed repeatable processes.</p>
+    <ul>
+      <li>Continuous vulnerability management</li>
+      <li>Phishing simulations & role-based training</li>
+      <li>Improve observability and response playbooks</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="meta">12+ months • Long Term</div>
+    <h3>Embed & Sustain</h3>
+    <p>Governance, culture and design changes to make security durable.</p>
+    <ul>
+      <li>Security-by-Design & policy automation</li>
+      <li>Board reporting & Cyber Risk Committee</li>
+      <li>Metrics, audits, and continual improvement</li>
+    </ul>
+  </div>
+</div>
+
+---
 
 ---
 
