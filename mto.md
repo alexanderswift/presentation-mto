@@ -86,47 +86,8 @@ Your presentation must cover a short, mid and long term plan.
 - Attack path: Employee endpoint → Database → SQL injection
 - Detection time: Last 7 days (performance degradation, not security alerts)
 - 
-- **Root cause: We cannot confirm full scope—insufficient logging**
----
 
 
 
 
----
-
-### The Solution: Defense-in-Depth (Layered Security)
-
-**10 controls at 50% effectiveness > 1 control at 99% effectiveness**
-
-```python
-            Layer 1: Endpoint (EDR, AV web proxy, user training)
-   ↓ If compromised...
-│ Layer 2: Network (segmentation, zero trust)
-│    ↓ If bypassed...
-│ Layer 3: Application (WAF, input sanitisation)
-│    ↓ If exploited...
-│ Layer 4: Rate Limiting (query throttling, alerts)
-│    ↓ If breached...
-│ Layer 5: Data Protection (encryption, DLP)
-│    ↓ Throughout...
-│ Layer 6: Detection (SIEM, SOC, Incident Response)
-```
-
----
-###### Layer 1: Endpoint (EDR, web proxy, training)     
-######      *↓ If compromised...*                           
-###### Layer 2: Network (segmentation, zero trust)
-###### *↓ If bypassed...*
-###### Layer 3: Application (WAF, input sanitisation)
-######    ↓ If exploited...                                │
-###### Layer 4: Rate Limiting (query throttling, alerts)   │
-######   ↓ If breached...                                 │
-###### Layer 5: Data Protection (encryption, DLP)          │
-######   ↓ Throughout...                                  │
-###### Layer 6: Detection (SIEM, SOC, Incident Response)  
----
-
-
-**Result: Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.**
-
----
+-

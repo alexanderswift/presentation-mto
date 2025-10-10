@@ -1,22 +1,201 @@
 ---
 marp: true
 theme: custom-default
-footer: 'https://example.com'
-marp: true
-theme: gaia
+# theme: gaia
 _class: lead
 paginate: true
 backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
-footer: 'https://https://www.linkedin.com/in/alexanderswift/'
+footer: 'https://www.linkedin.com/in/alexanderswift/'
+
+---
+# Interview Scenario: Moto Co, Data Breach
+### The plan: Control, Confidence & Capability
+<style>
+.vspace { height: 2.5rem; }
+</style>
+
+By Alexander Swift
+<style>
+.vspace { height: 1.5rem; }
+</style>
+<div class="vspace" aria-hidden="true"></div>
+
+
+<!-- CSS class variant -->
+<style>
+.headshot-wrapper {
+  text-align: center;
+  margin: 4.5rem 0;
+}
+.headshot {
+  width: 98px;
+  height: 98px;
+  border-radius: 80%;
+  object-fit: cover;
+  display: bottom;
+  vertical-align: middle;
+}
+</style>
+<div class="headshot-wrapper">
+  <img src="img/me.jpeg" alt="Alexander Swift — headshot" class="headshot" />
+</div>
 
 ---
 
-# 1. Sample Presentation
-![bg right](https://picsum.photos/800/600)
+
+| Section                            | Duration | Purpose                                           |
+| ---------------------------------- | -------- | ------------------------------------------------- |
+| 1. Opening & Context               | 2 min    | Set tone, summarise incident in plain English     |
+| 2. Impact Summary                  | 2 min    | Acknowledge what happened and its implications    |
+| 3. Root Cause Analysis             | 2 min    | Explain systemic issues, not just technical fault |
+| 4. Strategic Plan Overview         | 1 min    | Introduce 3-phase plan (short, mid, long term)    |
+| 5. Short-Term Actions (0–3 months) | 3 min    | Show immediate containment & confidence measures  |
+| 6. Mid-Term Actions (3–12 months)  | 3 min    | Show systemic improvement & employee uplift       |
+| 7. Long-Term Vision (12+ months)   | 2 min    | Position towards resilience, culture, governance  |
+| 8. Questions?                         | 10 min   | Reassure and invite questions                     |
 
 ---
 
+### **Slide 1: Title Slide**
+
+* “Post-Incident Cybersecurity Strategy and Response Plan”
+* Your name, role, and date
+
+---
+
+### **Slide 2: Executive Summary**
+
+* “The incident exposed both a technical vulnerability and a human factor.”
+* “This presentation outlines our strategic response to address both.”
+* Include one sentence on your overall objective:
+  *“Our goal is to prevent recurrence, uplift security culture, and embed resilience into our operations.”*
+
+---
+
+### **Slide 3: Incident Overview (Plain Language)**
+
+* What happened: breach source, timeline (very brief)
+* Root issue: started on employee endpoint, exploited external-facing system
+* Immediate containment achieved by [X] date
+* No ongoing threat
+
+*(Keep this tight — leadership wants to know we understand what happened and have control.)*
+
+---
+
+### **Slide 4: Impact Summary**
+
+* Data exposure or operational disruption summary
+* Business risk (e.g., reputation, regulatory exposure, trust)
+* Lessons learned: *"The breach highlighted systemic gaps — not a single point failure."*
+
+---
+
+### **Slide 5: Root Cause Analysis**
+
+**Key contributing factors:**
+
+* **Technical:** Inadequate patch management or visibility on major site.
+* **Human:** Employee awareness gap; phishing or malware execution.
+* **Systemic:** Lack of integrated detection and response; insufficient training cadence.
+
+*(Avoid blame — focus on learnings and systemic prevention.)*
+
+---
+
+### **Slide 6: Strategic Response Framework**
+
+* Introduce 3 horizons:
+  **Short Term (0–3 months): Stabilise and contain**
+  **Mid Term (3–12 months): Strengthen and educate**
+  **Long Term (12+ months): Embed and sustain**
+
+*(Show as a timeline graphic.)*
+
+---
+
+### **Slide 7: Short-Term Plan (0–3 months)**
+
+Focus: Containment, Assurance, Visibility
+
+* Validate and harden all high-risk systems
+* Conduct full compromise assessment
+* Review endpoint protection and logging
+* Mandatory refresher training for all employees
+* CEO/ELT weekly updates on progress
+
+*Outcome:* “Assurance of control and no active threat.”
+
+---
+
+### **Slide 8: Mid-Term Plan (3–12 months)**
+
+Focus: Uplift, Integration, Culture
+
+* Implement continuous vulnerability management and patch compliance dashboard
+* Deploy phishing simulation and role-based training
+* Introduce security champions in business units
+* Update incident response playbooks and tabletop testing
+* Review access management, MFA, and privilege audits
+
+*Outcome:* “Security becomes part of daily operations.”
+
+---
+
+### **Slide 9: Long-Term Plan (12+ months)**
+
+Focus: Resilience, Governance, Trust
+
+* Mature into a **Security-by-Design** model
+* Embed cyber awareness into onboarding and performance metrics
+* Establish Cyber Risk Committee reporting to the Board
+* Adopt ISO 27001 / Essential Eight maturity roadmap
+* Partner with HR for sustained behavioural change
+
+*Outcome:* “A cyber-resilient organisation that learns and adapts.”
+
+---
+
+### **Slide 10: Key Metrics for Success**
+
+* % systems patched within SLA
+* Phishing click rates trend
+* Mean time to detect/respond (MTTD/MTTR)
+* Awareness training completion rates
+* Audit findings closed within timeframe
+
+*Outcome:* “Transparent accountability and measurable progress.”
+
+---
+
+### **Slide 11: Executive Reassurance**
+
+* “We’ve contained the incident.”
+* “We’ve learned from it.”
+* “We’re strengthening people, process, and technology.”
+* “We’re building trust back through transparency and measurable action.”
+
+---
+
+### **Slide 12: Closing**
+
+* Summarise in one sentence: *“This is not just an IT recovery — it’s a resilience transformation.”*
+* Invite questions.
+
+---
+
+## 💡 Optional Q&A Preparation (10 min)
+
+Expect questions like:
+
+* “How do we ensure employees take this seriously?”
+* “What’s the cost or resource implication?”
+* “What assurance do we have it won’t happen again?”
+* “How are we measuring improvement?”
+* “What external validation are we seeking?”
+
+---- 
 <!-- Speaker Notes -->
 ## 2. Speaker nots and Lists
 
@@ -82,13 +261,6 @@ You can center images
 
 ---
 
-## 8. Icons
-
-<i class="fa-brands fa-twitter"></i> Twitter: 
-<i class="fa-brands fa-mastodon"></i> Mastodon: 
-<i class="fa-brands fa-linkedin"></i> LinkedIn: 
-<i class="fa fa-window-maximize"></i> Blog: 
-<i class="fa-brands fa-github"></i> GitHub: 
 
 ---
 
