@@ -103,51 +103,51 @@ body {
 
 ---
 
-# Roadmap: 
-
-  **Short Term (0–3 months): Containment** 
-    - Business-led, Identify Risks, Baseline & Contain.
-    - Strengthen Identity & Access, Time to Detect, Limit Exposure *if* Breached Again.
- 
-  **Mid Term (3–12 months): Controls**
-    - Employee uplift, Strengthen Controls, Measure & Defense-in-Depth.
-    - Uplift Observability, Policy and Governance 
-    - 3rd Party Risks, Confidence, Non-Repudiation of Actions.
- 
-  **Long Term (12+ months): Capability** 
-    - Resilience, Culture, Governance Framework(s),  People Capability.
-    - Embed Security Culture, Awareness, Accountability.
+### Roadmap: 
+Prioritizes, criticality, risk, and capability, engaging people / business.
+  ###### Short Term (0–3 months): Containment
+  - Business-led, Identify Risks, Baseline & Contain.
+  - Strengthen Identity & Access, Time to Detect, Limit Exposure *if*.
+  ###### Mid Term (3–12 months): Controls
+  - Employee uplift, Strengthen Controls, Measure & Defense-in-Depth.
+  - Uplift Observability, Policy and Governance 
+  - 3rd Party Risks, Confidence, Non-Repudiation of Actions.
+  ###### Long Term (12+ months): Capability** 
+  - Resilience, Culture, Governance Framework(s),  People Capability.
+  - Embed Security Culture, Awareness, Accountability.
 
 ---
 
 ### Solution: Defense-in-Depth (Layered), Engagement and Measurement.
-**Result:** An attack must succeed at ALL layers. Any single layer failing doesn't guarantee a breach.
+##### **Result:** An attack must succeed at ALL layers. Any single layer failing doesn't guarantee a breach.
 
 <div class="compact-two-col">
   <div class="col">
     <h3>Short Term (0–3 months): Containment</h3>
+    <b>Outcome:</b> Know and limit exposure to a breach.
     <ul>
-      <li>Partner with the business, assess high-risk systems</li>
-      <li>Access management, MFA, and privilege audits<li>
-      <li>Review endpoint protection and logging</li>
-      <li>Conduct table-top vulnerability simulations</li>
-      <li>Act on high risk findings</li>
-      <li>CEO/ELT bi-weekly updates</li>
+    <br></br>
+      <li>Partner with the business, assess high-risk systems.</li>
+      <li>Partner with the 3rd parties, assess risks.</li> 
+      <li>Access management, MFA, and privilege audits.</li>
+      <li>Review endpoint protection and logging.</li>
+      <li>Act on high risk findings.</li>
+      <li>CEO/ELT bi-weekly updates.</li>
     </ul>
   </div>
 
   <div class="col">
-    <h3>Mid-Term Plan (3–12 months)</h3>
-    Focus: Uplift, Integration, Culture
-    Outcome: Security becomes part of daily operations.
+    <h3>Mid-Term Plan (3–12 months): Controls</h3>
+    <b>Outcome:</b> Security = daily operations.
     <ul>
-      <li>Deploy phishing simulation and role-based training</li>
-      <li>Partner with HR, mandatory refresher training for ALL</li>
-      <li>Implement vulnerability and compliance dashboards</li>
-      <li>Review endpoint protection and logging for non-repudiation</li>
-      <li>Introduce security champions in business units</li>
-      <li>Uplift incident response playbooks, 3rd party risk</li>
-      <li>CEO/ELT receive Policy and Governance recommendations</li>
+    <br></br>
+      <li>Phishing simulation, role-based training.</li>
+      <li>Partner with HR, mandatory training for ALL.</li>
+      <li>Vulnerability and compliance dashboards.</li>
+      <li>Review endpoint protection, logging for non-repudiation.</li>
+      <li>Security champions in business units.</li>
+      <li>Uplift incident response playbooks, 3rd party risk.</li>
+      <li>Policy and Governance recommendations.</li>
     </ul>
   </div>
 </section>
@@ -155,40 +155,39 @@ body {
 --- 
 
 ### Solution: Defense-in-Depth (Layered), Engagement and Measurement.
-**Continued:** 
+##### **Continued.** 
 
 <div class="compact-two-col">
   <div class="col">
     <h3>Long Term (12+ months): Capability</h3>
-    Focus: Resilience, Governance, Trust
-    Outcome:A cyber-resilient organization that learns and adapts.
+    <b>Outcome:</b> A cyber-resilient organization that learns and adapts.
+    <br></br>
     <ul>
-      <li>Mature into a Privacy / Security-by-Design model</li>
-      <li>Vulnerabilities managed</li>
-      <li>Embed cyber awareness into onboarding and KPIs</li>
-      <li>Establish Cyber Risk Committee reporting to the Board</li>
-      <li>Adopt ISO 27001 / CIS / Essential Eight maturity roadmap</li>
-      <li>Partner with HR for sustained behavior & skills change</li>
-      <li>CEO/ELT bi-weekly updates</li>
+      <li>Mature Privacy / Security-by-Design model.</li>
+      <li>Vulnerabilities managed.</li>
+      <li>Embed awareness into onboarding and KPIs.</li>
+      <li>Cyber Risk Committee reporting to the Board.</li>
+      <li>Adopt ISO 27001 / CIS / Essential Eight maturity roadmap.</li>
+      <li>Partner with HR for sustained change.</li>
+      <li>CEO / ELT, quarterly updates.</li>
     </ul>
   </div>
 
   <div class="col">
-    <h3>Key Metrics</h3>
-    Focus: Uplift, Integration, Culture
-    Outcome: Transparent accountability and measurable progress.
+    <h3>Key Metrics: Serenity.</h3>
+    <b>Outcome:</b> Transparent, accountable and measurable progress.
+    <br></br>
     <ul>
-      <li>Zero breaches</li>
-      <li>Vulnerabilities and audit within X timeframe</li>
-      <li>Phishing simulation trends downwards</li>
-      <li>Mean time to detect/respond (MTTD/MTTR) in minutes</li>
-      <li>Awareness training completion rates</li>
-      <li>Security champions in X % of business units</li>
-      <li>Audit findings closed within timeframe</li>
+      <li>Zero data breaches.</li>
+      <li>Vulnerabilities and audit within X timeframe.</li>
+      <li>Phishing simulation trends downwards.</li>
+      <li>Mean time to detect/respond (MTTD/MTTR) in minutes.</li>
+      <li>Awareness training completion rates.</li>
+      <li>Security champions in X % of business units.</li>
+      <li>Audit findings closed within timeframe.</li>
     </ul>
   </div>
 </section>
-
 
 ---
 
