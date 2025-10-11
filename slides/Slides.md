@@ -154,7 +154,9 @@ body {
 
 --- 
 
-Key Metrics for Success
+### Solution: Defense-in-Depth (Layered), Engagement and Measurement.
+**Continued:** 
+
 <div class="compact-two-col">
   <div class="col">
     <h3>Long Term (12+ months): Capability</h3>
@@ -170,17 +172,11 @@ Key Metrics for Success
       <li>CEO/ELT bi-weekly updates</li>
     </ul>
   </div>
-### **Key Metrics**
 
-
-* 
-* Awareness training completion rates
-* Audit findings closed within timeframe
-*Outcome:* “Transparent accountability and measurable progress.”
   <div class="col">
     <h3>Key Metrics</h3>
     Focus: Uplift, Integration, Culture
-    Outcome: Security becomes part of daily operations.
+    Outcome: Transparent accountability and measurable progress.
     <ul>
       <li>Zero breaches</li>
       <li>Vulnerabilities and audit within X timeframe</li>
@@ -192,6 +188,7 @@ Key Metrics for Success
     </ul>
   </div>
 </section>
+
 
 ---
 
