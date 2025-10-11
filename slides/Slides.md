@@ -1,14 +1,32 @@
 ---
 marp: true
-# theme: default
-theme: custom-uncover
+theme: default
+# theme: custom-uncover
 _class: lead
 paginate: true
 backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
 footer: 'Alexander Swift'
-
+style: |
+  /* Two-column compact layout for a single slide */
+  section.compact-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* two equal columns */
+    gap: 0.8rem;                    /* space between columns */
+    padding: 0.8rem 1rem;
+    font-size: 0.82rem;             /* reduce body size to fit more text */
+    line-height: 1.03;              /* tighten line spacing */
+    hyphens: auto;                  /* allow hyphenation for long words */
+    -webkit-font-smoothing: antialiased;
+  }
+  section.compact-two-col .col { padding: 0 0.5rem; }
+  /* Slightly larger subheadings so hierarchy remains readable */
+  section.compact-two-col h3 { margin-top: 0; font-size: 1.05em; }
+  /* Tighter list spacing */
+  section.compact-two-col ul { margin: 0; padding-left: 1rem; }
+  section.compact-two-col li { margin-bottom: 0.18rem; }
 ---
+
 # Interview Scenario: Data Breach
 ### Todays session: **Addressing Recurrence & Security Awareness Concerns**.
 ### Cybersecurity Strategy and Response Plan: **Contain, Controls & Capability**.
@@ -108,30 +126,31 @@ body {
 
 <section class="compact-two-col">
   <div class="col">
-
-##### Short-Term Plan (0–3 months)
-  * Review access management, MFA, and privilege audits
-  * Partner with Business, assess all high-risk systems
-  * Conduct compromise table-top simulations
-  * Review endpoint protection and logging
-  * Mandatory refresher training for all employees
-  * CEO/ELT bi-weekly updates on progress
-*Outcome:* “Assurance of control and no active threat.” 
+    Short-Term Plan (0–3 months)
+    - Review access management, MFA, and privilege audits
+    - Partner with Business, assess all high-risk systems
+    - Conduct compromise table-top simulations
+    - Review endpoint protection and logging
+    - Mandatory refresher training for all employees
+    - CEO/ELT bi-weekly updates on progress
+    *Outcome:* “Assurance of control and no active threat.” 
  
   </div>
 
   <div class="col">
-  ##### Mid-Term Plan (3–12 months) 
-  * Focus: Uplift, Integration, Culture
-  * Implement vulnerability and compliance dashboard
-  * Deploy phishing simulation and role-based training
-  * Introduce security champions in business units
-  * Uplift incident response playbooks and testing
-*Outcome:* “Security becomes part of daily operations.”
+    Mid-Term Plan (3–12 months) 
+    - Focus: Uplift, Integration, Culture
+    - Implement vulnerability and compliance dashboard
+    - Deploy phishing simulation and role-based training
+    - Introduce security champions in business units
+    - Uplift incident response playbooks and testing
+    *Outcome:* “Security becomes part of daily operations.”
   </div>
 </section>
 
---- Key Metrics for Success
+--- 
+
+Key Metrics for Success
 
 
   <div style="flex: 1;">
