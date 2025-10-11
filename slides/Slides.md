@@ -88,9 +88,9 @@ body {
 
 ### **Failure of Controls (Root Causes)**
 
-###### Systemic control weaknesses across people, process and technology. 
+###### Systemic control weaknesses across people, process and technology.
   - Observability and non-repudiation across systems, limiting early detection and forensic confidence.
-  - Poor segmentation, data handling and validation practices enabled misuse of systems.
+  - Poor segmentation, data handling and change / security validation practices enabled misuse of systems.
   - Awareness gaps around phishing, malware handling, and secure IT & development practices enabled the breach.
   - Inadequate or unclear third-party & supplier risk management, escalation and notification procedures failed to provide clarity.
   - Absence of a coordinated detection and response framework spanning business and technology domains.
@@ -108,10 +108,10 @@ body {
   ###### Short Term (0–3 months): Containment
   - Identify and contain threats, establish baselines, and strengthen identity & access, reduce the Time to Detect and Limit Exposure *if*.
   ###### Mid Term (3–12 months): Controls
-  - Employee uplift, Measure & Strengthen Controls, Non-Repudiation, Defense-in-Depth, Uplift Observability, Risk, Policy and Governance. 3rd Party Risks, Confidence,.
+  - Employee uplift, Measure & Strengthen Controls, Non-Repudiation, Defense-in-Depth, Security Testing, Observability, Policy and Governance. 3rd Party Risks, Confidence,.
   ###### Long Term (12+ months): Capability
-  - Resilience, Culture, Governance Framework(s),  People Capability.
-  - Embed Security Culture, Awareness, Accountability.
+  - Resilience, Culture, Governance Framework(s), People Capability.
+  - Embed Secure Development, Security Culture, Awareness, Accountability.
 
 ---
 
@@ -161,7 +161,7 @@ body {
     <br></br>
     <ul>
       <li>Mature Privacy / Security-by-Design model.</li>
-      <li>Vulnerabilities managed.</li>
+      <li>Vulnerabilities managed, automated security tests.</li>
       <li>Embed awareness into onboarding and KPIs.</li>
       <li>Cyber Risk Committee reporting to the Board.</li>
       <li>Adopt ISO 27001 / CIS / Essential Eight maturity roadmap.</li>
@@ -176,7 +176,7 @@ body {
     <br></br>
     <ul>
       <li>Zero data breaches.</li>
-      <li>Vulnerabilities and audit within X timeframe.</li>
+      <li>Vulnerabilities and audit findings managed within X timeframe.</li>
       <li>Phishing simulation trends downwards.</li>
       <li>Mean time to detect/respond (MTTD/MTTR) in minutes.</li>
       <li>Awareness training completion rates.</li>
