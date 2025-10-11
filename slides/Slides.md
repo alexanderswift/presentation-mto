@@ -8,23 +8,22 @@ backgroundColor: #ffffffff
 backgroundImage: url('https://marp.app/assets/hero-background.svg')
 footer: 'Alexander Swift'
 style: |
-  /* Two-column compact layout for a single slide */
-  section.compact-two-col {
+  /* Two-column compact layout — use a div wrapper (not <section>) */
+  .compact-two-col {
     display: grid;
-    grid-template-columns: 1fr 1fr; /* two equal columns */
-    gap: 0.8rem;                    /* space between columns */
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
     padding: 0.8rem 1rem;
-    font-size: 0.82rem;             /* reduce body size to fit more text */
-    line-height: 1.03;              /* tighten line spacing */
-    hyphens: auto;                  /* allow hyphenation for long words */
+    font-size: 0.82rem;
+    line-height: 1.03;
+    hyphens: auto;
+    word-break: break-word;
     -webkit-font-smoothing: antialiased;
   }
-  section.compact-two-col .col { padding: 0 0.5rem; }
-  /* Slightly larger subheadings so hierarchy remains readable */
-  section.compact-two-col h3 { margin-top: 0; font-size: 1.05em; }
-  /* Tighter list spacing */
-  section.compact-two-col ul { margin: 0; padding-left: 1rem; }
-  section.compact-two-col li { margin-bottom: 0.18rem; }
+  .compact-two-col .col { padding: 0 0.5rem; }
+  .compact-two-col h3 { margin-top: 0; font-size: 1.04em; }
+  .compact-two-col ul { margin: 0; padding-left: 1rem; }
+  .compact-two-col li { margin-bottom: 0.18rem; }
 ---
 
 # Interview Scenario: Data Breach
@@ -104,81 +103,95 @@ body {
 
 ---
 
-# Strategy Roadmap: 
+# Roadmap: 
 
   **Short Term (0–3 months): Containment** 
-    - Business-led, Determine Risks and Baseline, Measure & Contain.
-    - Strengthen identity & access, detection time, limit exposure *if* breached again.
+    - Business-led, Identify Risks, Baseline & Contain.
+    - Strengthen Identity & Access, Time to Detect, Limit Exposure *if* Breached Again.
  
   **Mid Term (3–12 months): Controls**
-    - Employee uplift, Strengthen Controls, Defense-in-Depth.
-    - Uplift observability, policy and governance across all assets, inc 3rd party to deliver confidence in security & non-repudiation of actions.
+    - Employee uplift, Strengthen Controls, Measure & Defense-in-Depth.
+    - Uplift Observability, Policy and Governance 
+    - 3rd Party Risks, Confidence, Non-Repudiation of Actions.
  
   **Long Term (12+ months): Capability** 
-    - Resilience, Culture, Governance Framework and People Capability.
-    - Embed a security culture through awareness and accountability.
-    
+    - Resilience, Culture, Governance Framework(s),  People Capability.
+    - Embed Security Culture, Awareness, Accountability.
+
 ---
 
-### The Solution: Defense-in-Depth (Layered Security)
+### Solution: Defense-in-Depth (Layered), Engagement and Measurement.
+**Result:** An attack must succeed at ALL layers. Any single layer failing doesn't guarantee a breach.
 
-**Result:** Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.
-
-<section class="compact-two-col">
+<div class="compact-two-col">
   <div class="col">
-    Short-Term Plan (0–3 months)
-    - Review access management, MFA, and privilege audits
-    - Partner with Business, assess all high-risk systems
-    - Conduct compromise table-top simulations
-    - Review endpoint protection and logging
-    - Mandatory refresher training for all employees
-    - CEO/ELT bi-weekly updates on progress
-    *Outcome:* “Assurance of control and no active threat.” 
- 
+    <h3>Short Term (0–3 months): Containment</h3>
+    <ul>
+      <li>Partner with the business, assess high-risk systems</li>
+      <li>Access management, MFA, and privilege audits<li>
+      <li>Review endpoint protection and logging</li>
+      <li>Conduct table-top vulnerability simulations</li>
+      <li>Act on high risk findings</li>
+      <li>CEO/ELT bi-weekly updates</li>
+    </ul>
   </div>
 
   <div class="col">
-    Mid-Term Plan (3–12 months) 
-    - Focus: Uplift, Integration, Culture
-    - Implement vulnerability and compliance dashboard
-    - Deploy phishing simulation and role-based training
-    - Introduce security champions in business units
-    - Uplift incident response playbooks and testing
-    *Outcome:* “Security becomes part of daily operations.”
+    <h3>Mid-Term Plan (3–12 months)</h3>
+    Focus: Uplift, Integration, Culture
+    Outcome: Security becomes part of daily operations.
+    <ul>
+      <li>Deploy phishing simulation and role-based training</li>
+      <li>Partner with HR, mandatory refresher training for ALL</li>
+      <li>Implement vulnerability and compliance dashboards</li>
+      <li>Review endpoint protection and logging for non-repudiation</li>
+      <li>Introduce security champions in business units</li>
+      <li>Uplift incident response playbooks, 3rd party risk</li>
+      <li>CEO/ELT receive Policy and Governance recommendations</li>
+    </ul>
   </div>
 </section>
 
 --- 
 
 Key Metrics for Success
-
-
-  <div style="flex: 1;">
-
-  ## Long-Term Plan (12+ months)
-  * Focus: Resilience, Governance, Trust
-  * Mature into a Security-by-Design model
-  * Embed cyber awareness into onboarding and KPIs
-  * Establish Cyber Risk Committee reporting to the Board
-  * Adopt ISO 27001 / Essential Eight maturity roadmap
-  * Partner with HR for sustained behavioural change
-*Outcome:* “A cyber-resilient organisation that learns and adapts.”
-
+<div class="compact-two-col">
+  <div class="col">
+    <h3>Long Term (12+ months): Capability</h3>
+    Focus: Resilience, Governance, Trust
+    Outcome:A cyber-resilient organization that learns and adapts.
+    <ul>
+      <li>Mature into a Privacy / Security-by-Design model</li>
+      <li>Vulnerabilities managed</li>
+      <li>Embed cyber awareness into onboarding and KPIs</li>
+      <li>Establish Cyber Risk Committee reporting to the Board</li>
+      <li>Adopt ISO 27001 / CIS / Essential Eight maturity roadmap</li>
+      <li>Partner with HR for sustained behavior & skills change</li>
+      <li>CEO/ELT bi-weekly updates</li>
+    </ul>
   </div>
-</div>
-
----
-
-
 ### **Key Metrics**
 
-* Zero breaches
-* % systems 
-* Phishing click rates trend
-* Mean time to detect/respond (MTTD/MTTR)
+
+* 
 * Awareness training completion rates
 * Audit findings closed within timeframe
 *Outcome:* “Transparent accountability and measurable progress.”
+  <div class="col">
+    <h3>Key Metrics</h3>
+    Focus: Uplift, Integration, Culture
+    Outcome: Security becomes part of daily operations.
+    <ul>
+      <li>Zero breaches</li>
+      <li>Vulnerabilities and audit within X timeframe</li>
+      <li>Phishing simulation trends downwards</li>
+      <li>Mean time to detect/respond (MTTD/MTTR) in minutes</li>
+      <li>Awareness training completion rates</li>
+      <li>Security champions in X % of business units</li>
+      <li>Audit findings closed within timeframe</li>
+    </ul>
+  </div>
+</section>
 
 ---
 
