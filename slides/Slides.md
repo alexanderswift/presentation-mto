@@ -68,7 +68,7 @@ body {
 
 ### **Executive Summary**
 
-**Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed a people, process and technology vulnerabilities.
+**Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed a people, process, and technology vulnerabilities.
 
 **Our goal:** A significant reduction in the likelihood of recurrence, uplift security education, uplift cyber controls and embed fit-for-purpose security into our operations.
 
@@ -97,19 +97,19 @@ body {
 
 ---
 ### **Strategic Response**
-**Risk and Investment Focus:** Building capabilities in order of criticality, risk reduction and cost.
-**Strategic Remediation Plan** is how the incident becomes a turning point, a reduced risk of recurrence. 
-**Lessons learned** translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
+**Risk and investment focus:** Building capabilities in order of criticality, risk reduction and cost.
+**The Strategic Remediation Plan** is how the incident becomes a turning point, and a reduced risk of recurrence. 
+**Lessons Learned** translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
 
 ---
 
 ### Roadmap: 
-Prioritizes, criticality, risk, and capability, engaging people / business.
+**Prioritizes**: Criticality, risk, and capability, while engaging people and the business.
   ###### Short Term (0–3 months): Containment
-  - Identify and Contain Threats, Baseline, Strengthen Identity & Access,the Time to Detect and Limit Exposure *if*.
+  - Identify and contain threats, establish baselines, and strengthen identity & access, reduce the Time to Detect and Limit Exposure *if*.
   ###### Mid Term (3–12 months): Controls
   - Employee uplift, Measure & Strengthen Controls, Non-Repudiation, Defense-in-Depth, Uplift Observability, Risk, Policy and Governance. 3rd Party Risks, Confidence,.
-  ###### Long Term (12+ months): Capability** 
+  ###### Long Term (12+ months): Capability
   - Resilience, Culture, Governance Framework(s),  People Capability.
   - Embed Security Culture, Awareness, Accountability.
 
