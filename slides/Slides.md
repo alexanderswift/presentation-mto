@@ -105,6 +105,9 @@ body {
 
 **Result:** Attack must succeed at ALL layers. Any single layer failing doesn't guarantee breach.
 
+<section class="compact-two-col">
+  <div class="col">
+
 ##### Short-Term Plan (0–3 months)
   * Review access management, MFA, and privilege audits
   * Partner with Business, assess all high-risk systems
@@ -115,8 +118,8 @@ body {
 *Outcome:* “Assurance of control and no active threat.” 
  
   </div>
-  <div style="flex: 1;">
-  
+
+  <div class="col">
   ##### Mid-Term Plan (3–12 months) 
   * Focus: Uplift, Integration, Culture
   * Implement vulnerability and compliance dashboard
@@ -125,6 +128,7 @@ body {
   * Uplift incident response playbooks and testing
 *Outcome:* “Security becomes part of daily operations.”
   </div>
+</section>
 
 --- Key Metrics for Success
 
