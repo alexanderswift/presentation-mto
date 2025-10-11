@@ -133,7 +133,7 @@ body {
 
   ## Long-Term Plan (12+ months)
   * Focus: Resilience, Governance, Trust
-  * Mature into a **Security-by-Design** model
+  * Mature into a Security-by-Design model
   * Embed cyber awareness into onboarding and KPIs
   * Establish Cyber Risk Committee reporting to the Board
   * Adopt ISO 27001 / Essential Eight maturity roadmap
