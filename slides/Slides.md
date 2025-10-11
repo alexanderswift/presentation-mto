@@ -106,12 +106,9 @@ body {
 ### Roadmap: 
 Prioritizes, criticality, risk, and capability, engaging people / business.
   ###### Short Term (0–3 months): Containment
-  - Business-led, Identify Risks, Baseline & Contain.
-  - Strengthen Identity & Access, Time to Detect, Limit Exposure *if*.
+  - Identify and Contain Threats, Baseline, Strengthen Identity & Access,the Time to Detect and Limit Exposure *if*.
   ###### Mid Term (3–12 months): Controls
-  - Employee uplift, Strengthen Controls, Measure & Defense-in-Depth.
-  - Uplift Observability, Policy and Governance 
-  - 3rd Party Risks, Confidence, Non-Repudiation of Actions.
+  - Employee uplift, Measure & Strengthen Controls, Non-Repudiation, Defense-in-Depth, Uplift Observability, Risk, Policy and Governance. 3rd Party Risks, Confidence,.
   ###### Long Term (12+ months): Capability** 
   - Resilience, Culture, Governance Framework(s),  People Capability.
   - Embed Security Culture, Awareness, Accountability.
