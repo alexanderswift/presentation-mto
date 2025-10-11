@@ -76,7 +76,7 @@ body {
 
 ### **Incident Overview**
 * What Happened: Unauthorised access to Personally Identifiable Information.
-* Attack Path: Employee endpoint → Database → SQL injection.
+* Attack Path: Employee endpoint → Network → Database → SQL injection (misconfiguration).
 * Detection Time: days, triggered by performance not security alerts!
 
 ### **Business Impact**
@@ -90,7 +90,7 @@ body {
 
 ###### Systemic control weaknesses across people, process and technology.
   - Observability and non-repudiation across systems, limiting early detection and forensic confidence.
-  - Poor segmentation, data handling and change / security validation practices enabled misuse of systems.
+  - Poor network segmentation, misconfiguration, data handling and change / security / practices enabled misuse of systems.
   - Awareness gaps around phishing, malware handling, and secure IT & development practices enabled the breach.
   - Inadequate or unclear third-party & supplier risk management, escalation and notification procedures failed to provide clarity.
   - Absence of a coordinated detection and response framework spanning business and technology domains.
@@ -98,7 +98,9 @@ body {
 ---
 ### **Strategic Response**
 **Risk and investment focus:** Building capabilities in order of criticality, risk reduction and cost.
+
 **The Strategic Remediation Plan** is how the incident becomes a turning point, and a reduced risk of recurrence. 
+
 **Lessons Learned** translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
 
 ---
@@ -106,12 +108,12 @@ body {
 ### Roadmap: 
 **Prioritizes**: Criticality, risk, and capability, while engaging people and the business.
   ###### Short Term (0–3 months): Containment
-  - Identify and contain threats, establish baselines, and strengthen identity & access, reduce the Time to Detect and Limit Exposure *if*.
+  Identify and contain threats, establish a baseline, strengthen identity, access, network, data handling. Target, reduce Time to Detect and Limit Exposure *if*.
   ###### Mid Term (3–12 months): Controls
-  - Employee uplift, Measure & Strengthen Controls, Non-Repudiation, Defense-in-Depth, Security Testing, Observability, Policy and Governance. 3rd Party Risks, Confidence,.
+  Employee uplift, Policy and Governance and 3rd Party Risk confidence. 
+  Measure Controls, add Non-Repudiation, Defense-in-Depth, Testing, and Observability.
   ###### Long Term (12+ months): Capability
-  - Resilience, Culture, Governance Framework(s), People Capability.
-  - Embed Secure Development, Security Culture, Awareness, Accountability.
+  Resilience, Embed Security Culture, People Capability and Governance Framework(s).
 
 ---
 
@@ -127,6 +129,7 @@ body {
       <li>Partner with the business, assess high-risk systems.</li>
       <li>Partner with the 3rd parties, assess risks.</li> 
       <li>Access management, MFA, and privilege audits.</li>
+      <li>Data handling and lifecycle audit.</li>
       <li>Review endpoint protection and logging.</li>
       <li>Act on high risk findings.</li>
       <li>CEO/ELT bi-weekly updates.</li>
@@ -138,12 +141,12 @@ body {
     <b>Outcome:</b> Security = daily operations.
     <ul>
     <br></br>
-      <li>Phishing simulation, role-based training.</li>
-      <li>Partner with HR, mandatory training for ALL.</li>
-      <li>Vulnerability and compliance dashboards.</li>
-      <li>Review endpoint protection, logging for non-repudiation.</li>
+      <li>Partner with HR, Phishing simulation and role-based training.</li>
+      <li>Partner with IT, uplift configuration approach.</li>
+      <li>Review / implement endpoint protection, logging for non-repudiation.</li>
       <li>Security champions in business units.</li>
       <li>Uplift incident response playbooks, 3rd party risk.</li>
+      <li>Vulnerability and compliance dashboards.</li>
       <li>Policy and Governance recommendations.</li>
     </ul>
   </div>
