@@ -1,6 +1,7 @@
 ---
 marp: true
-theme: default
+# theme: default
+theme: custom-uncover
 _class: lead
 paginate: true
 backgroundColor: #ffffffff
