@@ -27,8 +27,8 @@ style: |
 ---
 
 # Interview Scenario: Data Breach
-### Today's session: **Addressing Recurrence & Security Awareness Concerns**.
-#### Cybersecurity Strategy and Response Plan: **Containment, Controls & Capability**.
+### **Today's session:** Addressing Recurrence & Security Awareness Concerns.
+#### **Cybersecurity Strategy and Response Plan:** Containment, Controls & Capability.
 
 <style>
 body {
@@ -67,9 +67,9 @@ body {
 
 ### **Executive Summary**
 
-**Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed people, process, and technology vulnerabilities.
+##### **Vulnerability:** *A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed people, process, and technology vulnerabilities.
 
-**Our goal:** A significant reduction in the likelihood of recurrence, uplifting employee cyber awareness, uplifting cyber responses, and embedding fit-for-business security controls.
+##### **Our goal:** A significant reduction in the likelihood of recurrence, uplifting employee cyber awareness, uplifting cyber responses, and embedding fit-for-business security controls.
 
 ---
 
@@ -86,8 +86,7 @@ body {
 ---
 
 ### **Failure of Controls (Root Causes)**
-
-###### Systemic control weaknesses across people, process and technology.
+###### **Systemic control weaknesses across people, process and technology.**
   * Observability and non-repudiation across systems, limiting early detection and forensic confidence.
   * Network segmentation, misconfiguration, data handling and sanitization,  / security / practices enabled misuse of systems.
   * Awareness gaps involving phishing, malware, data handling, and secure IT & development practices enabled the breach.
@@ -96,15 +95,15 @@ body {
 
 ---
 ### **Strategic Response**
-**Risk and investment focus:** Building capabilities in order of criticality, risk reduction and cost.
+##### **Risk and investment focus:** Building capabilities in order of criticality, risk reduction and cost.
 
-**The Strategic Remediation Plan** is how the incident becomes a turning point, and results in a reduced risk of recurrence. 
+##### **The Strategic Remediation Plan** is how the incident becomes a turning point, and results in a reduced risk of recurrence. 
 
-**Lessons Learned** translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
+##### **Lessons Learned** translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
 
 ---
 
-### Roadmap: 
+### **Roadmap:** 
 ##### **Prioritizes**: Criticality, risk, and capability, while engaging people and the business.
   ###### Short Term (0–3 months): Containment
   Identify and contain threats. Establish a baseline, strengthen identity, access, network, and data handling. Target, reduce Time to Detect and Limit Exposure *if*.
@@ -116,7 +115,7 @@ body {
 
 ---
 
-### Solution: Defense-in-Depth (Layered), Engagement and Measurement.
+### **Solution:** Defense-in-Depth, Engagement and Measurement.
 ##### **Result:** An attack must succeed at ALL layers. Any single layer failing doesn't guarantee a breach.
 
 <div class="compact-two-col">
@@ -153,7 +152,7 @@ body {
 
 --- 
 
-### Solution: Defense-in-Depth (Layered), Engagement and Measurement.
+### **Solution:** Defense-in-Depth (Layered), Engagement and Measurement.
 ##### **Continued.** 
 
 <div class="compact-two-col">
@@ -190,4 +189,4 @@ body {
 
 ---
 
-# <!--fit--> Questions?
+ # <!--fit--> **Questions?**
