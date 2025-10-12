@@ -90,8 +90,8 @@ body {
 
 ###### Systemic control weaknesses across people, process and technology.
   - Observability and non-repudiation across systems, limiting early detection and forensic confidence.
-  - Poor network segmentation, misconfiguration, data handling and change / security / practices enabled misuse of systems.
-  - Awareness gaps around phishing, malware handling, and secure IT & development practices enabled the breach.
+  - Network segmentation, misconfiguration, data handling and sanitization,  / security / practices enabled misuse of systems.
+  - Awareness gaps phishing, malware, data handling, and secure IT & development practices enabled the breach.
   - Inadequate or unclear third-party & supplier risk management, escalation and notification procedures failed to provide clarity.
   - Absence of a coordinated detection and response framework spanning business and technology domains.
 
