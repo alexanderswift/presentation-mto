@@ -27,8 +27,8 @@ style: |
 ---
 
 # Interview Scenario: Data Breach
-### Todays session: **Addressing Recurrence & Security Awareness Concerns**.
-### Cybersecurity Strategy and Response Plan: **Contain, Controls & Capability**.
+### Today's session: **Addressing Recurrence & Security Awareness Concerns**.
+### Cybersecurity Strategy and Response Plan: **Containment, Controls & Capability**.
 
 <style>
 body {
@@ -68,20 +68,20 @@ body {
 
 ### **Executive Summary**
 
-**Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed a people, process, and technology vulnerabilities.
+**Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed people, process, and technology vulnerabilities.
 
-**Our goal:** A significant reduction in the likelihood of recurrence, uplift security education, uplift cyber controls and embed fit-for-purpose security into our operations.
+**Our goal:** A significant reduction in the likelihood of recurrence, uplifting security education, uplifting cyber controls and embedding fit-for-purpose security.
 
 ---
 
 ### **Incident Overview**
-* What Happened: Unauthorised access to Personally Identifiable Information.
+* What Happened: Unauthorized access to Personally Identifiable Information.
 * Attack Path: Employee endpoint → Network → Database → SQL injection (misconfiguration).
-* Detection Time: days, triggered by performance not security alerts!
+* Detection Time: Days, triggered by performance not security alerts!
 
 ### **Business Impact**
 * PII records, potential Notifiable Data Breach (NDB) and exposure to multi-million dollar fines.
-* Business risk (e.g., reputation, regulatory exposure, trust, business disruption, distraction and increased cyber insurance cost).
+* Business risk (e.g., reputation, regulatory exposure, trust, business disruption, distraction, and increased cyber insurance cost).
 * Potential onward exposure of customers to email and phone scams/phishing.
 
 ---
@@ -91,15 +91,15 @@ body {
 ###### Systemic control weaknesses across people, process and technology.
   - Observability and non-repudiation across systems, limiting early detection and forensic confidence.
   - Network segmentation, misconfiguration, data handling and sanitization,  / security / practices enabled misuse of systems.
-  - Awareness gaps phishing, malware, data handling, and secure IT & development practices enabled the breach.
-  - Inadequate or unclear third-party & supplier risk management, escalation and notification procedures failed to provide clarity.
+  - Awareness gaps involving phishing, malware, data handling, and secure IT & development practices enabled the breach.
+  - Inadequate or unclear Third-Party Risk management. Escalation, and notification procedures failed to provide clarity.
   - Absence of a coordinated detection and response framework spanning business and technology domains.
 
 ---
 ### **Strategic Response**
 **Risk and investment focus:** Building capabilities in order of criticality, risk reduction and cost.
 
-**The Strategic Remediation Plan** is how the incident becomes a turning point, and a reduced risk of recurrence. 
+**The Strategic Remediation Plan** is how the incident becomes a turning point, and results in a reduced risk of recurrence. 
 
 **Lessons Learned** translated into clear, funded, and measurable outcomes that build a lasting cyber resilience.
 
@@ -108,9 +108,9 @@ body {
 ### Roadmap: 
 **Prioritizes**: Criticality, risk, and capability, while engaging people and the business.
   ###### Short Term (0–3 months): Containment
-  Identify and contain threats, establish a baseline, strengthen identity, access, network, data handling. Target, reduce Time to Detect and Limit Exposure *if*.
+  Identify and contain threats. Establish a baseline, strengthen identity, access, network, and data handling. Target, reduce Time to Detect and Limit Exposure *if*.
   ###### Mid Term (3–12 months): Controls
-  Employee uplift, Policy and Governance and 3rd Party Risk confidence. 
+  Employee uplift, Policy and Governance, and Third-Party Risk confidence. 
   Measure Controls, add Non-Repudiation, Defense-in-Depth, Testing, and Observability.
   ###### Long Term (12+ months): Capability
   Resilience, Embed Security Culture, People Capability and Governance Framework(s).
@@ -127,7 +127,7 @@ body {
     <ul>
     <br></br>
       <li>Partner with the business, assess high-risk systems.</li>
-      <li>Partner with the 3rd parties, assess risks.</li> 
+      <li>Partner with the suppliers, assess risks to our external systems.</li> 
       <li>Access management, MFA, and privilege audits.</li>
       <li>Data handling and lifecycle audit.</li>
       <li>Review endpoint protection and logging.</li>
@@ -163,7 +163,7 @@ body {
     <b>Outcome:</b> A cyber-resilient organization that learns and adapts.
     <br></br>
     <ul>
-      <li>Mature Privacy / Security-by-Design model.</li>
+      <li>Mature Privacy / Secure-by-Design models.</li>
       <li>Vulnerabilities managed, automated security tests.</li>
       <li>Embed awareness into onboarding and KPIs.</li>
       <li>Cyber Risk Committee reporting to the Board.</li>
@@ -175,7 +175,7 @@ body {
 
   <div class="col">
     <h3>Key Metrics: Serenity.</h3>
-    <b>Outcome:</b> Transparent, accountable and measurable progress.
+    <b>Outcome:</b> Transparent, accountable, and measurable progress.
     <br></br>
     <ul>
       <li>Zero data breaches.</li>
