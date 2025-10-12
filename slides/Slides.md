@@ -89,11 +89,11 @@ body {
 ### **Failure of Controls (Root Causes)**
 
 ###### Systemic control weaknesses across people, process and technology.
-  - Observability and non-repudiation across systems, limiting early detection and forensic confidence.
-  - Network segmentation, misconfiguration, data handling and sanitization,  / security / practices enabled misuse of systems.
-  - Awareness gaps involving phishing, malware, data handling, and secure IT & development practices enabled the breach.
-  - Inadequate or unclear Third-Party Risk management. Escalation, and notification procedures failed to provide clarity.
-  - Absence of a coordinated detection and response framework spanning business and technology domains.
+  * Observability and non-repudiation across systems, limiting early detection and forensic confidence.
+  * Network segmentation, misconfiguration, data handling and sanitization,  / security / practices enabled misuse of systems.
+  * Awareness gaps involving phishing, malware, data handling, and secure IT & development practices enabled the breach.
+  * Inadequate or unclear Third-Party Risk management. Escalation, and notification procedures failed to provide clarity.
+  * Absence of a coordinated detection and response framework spanning business and technology domains.
 
 ---
 ### **Strategic Response**
