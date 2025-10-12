@@ -26,7 +26,7 @@ style: |
   .compact-two-col li { margin-bottom: 0.18rem; }
 ---
 
-# Interview Scenario: Data Breach
+# **Interview Scenario:** Data Breach
 ### **Today's session:** Addressing Recurrence & Security Awareness Concerns.
 #### **Cybersecurity Strategy and Response Plan:** Containment, Controls & Capability.
 
