@@ -28,7 +28,7 @@ style: |
 
 # Interview Scenario: Data Breach
 ### Today's session: **Addressing Recurrence & Security Awareness Concerns**.
-### Cybersecurity Strategy and Response Plan: **Containment, Controls & Capability**.
+#### Cybersecurity Strategy and Response Plan: **Containment, Controls & Capability**.
 
 <style>
 body {
@@ -60,7 +60,7 @@ body {
 }
 </style>
 <div class="headshot-wrapper">
-  <img src="img/me.jpeg" alt="Alexander Swift — headshot" class="headshot" />
+  <img src="img/me.jpeg" alt="Alexander Swift — headshot" class="headshot" ><p class="name">Alexander Swift</p>
 </div>
 
 ---
@@ -69,7 +69,7 @@ body {
 
 **Vulnerability:** '*A weakness in an information system, security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.*' The incident exposed people, process, and technology vulnerabilities.
 
-**Our goal:** A significant reduction in the likelihood of recurrence, uplifting security education, uplifting cyber controls and embedding fit-for-purpose security.
+**Our goal:** A significant reduction in the likelihood of recurrence, uplifting employee cyber awareness, uplifting cyber responses, and embedding fit-for-business security controls.
 
 ---
 
