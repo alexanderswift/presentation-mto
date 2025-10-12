@@ -48,7 +48,7 @@ body {
 <style>
 .headshot-wrapper {
   text-align: center;
-  margin: 4.5rem 0;
+  margin: 2.5rem 0;
 }
 .headshot {
   width: 98px;
@@ -62,7 +62,6 @@ body {
 <div class="headshot-wrapper">
   <img src="img/me.jpeg" alt="Alexander Swift — headshot" class="headshot" />
 </div>
-
 
 ---
 
@@ -106,7 +105,7 @@ body {
 ---
 
 ### Roadmap: 
-**Prioritizes**: Criticality, risk, and capability, while engaging people and the business.
+##### **Prioritizes**: Criticality, risk, and capability, while engaging people and the business.
   ###### Short Term (0–3 months): Containment
   Identify and contain threats. Establish a baseline, strengthen identity, access, network, and data handling. Target, reduce Time to Detect and Limit Exposure *if*.
   ###### Mid Term (3–12 months): Controls
