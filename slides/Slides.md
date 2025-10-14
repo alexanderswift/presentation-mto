@@ -126,7 +126,7 @@ body {
     <br></br>
       <li>Partner with the business, assess high-risk systems.</li>
       <li>Partner with the suppliers, assess risks to our external systems.</li> 
-      <li>Access management, MFA, and privilege audits.</li>
+      <li>Access management, Multi-Factor Authentication, and privilege audits.</li>
       <li>Data handling and lifecycle audit.</li>
       <li>Review endpoint protection and logging.</li>
       <li>Act on high risk findings.</li>
